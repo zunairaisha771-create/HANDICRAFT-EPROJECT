@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venus Handicrafts Gallery</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background: #fff8f0;
+            font-family: Arial;
+        }
+
+        .navbar {
+            background: #6b3e26;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-weight: bold;
+            font-size: 26px;
+        }
+
+        .header {
+            background: #3b2215;
+            color: white;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .filter-btn {
+            border: none;
+            background: #d4a373;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 25px;
+            color: white;
+        }
+
+        .filter-btn:hover {
+            background: #6b3e26;
+        }
+
+        .gallery {
+            padding: 50px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            height: 220px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .footer {
+            background: #3b2215;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand">
+            <i class="fas fa-gem"></i> VENUS HANDICRAFTS
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="product.html">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="query.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="header">
+    <h1>Our Handicraft Gallery</h1>
+    <p>Beautiful handmade items collection</p>
+</div>
+
+
+<div class="text-center py-5">
+    <a href="product.html" class="btn btn-lg" style="background:#6b3e26; color:white; border-radius:30px; padding:10px 40px;">
+        View Products
+    </a>
+</div>
+
+<div class="text-center mt-4">
+    <button class="filter-btn" onclick="filter('all')">All</button>
+    <button class="filter-btn" onclick="filter('pottery')">Pottery</button>
+    <button class="filter-btn" onclick="filter('wood')">Wood</button>
+    <button class="filter-btn" onclick="filter('embroidery')">Embroidery</button>
+    <button class="filter-btn" onclick="filter('decor')">Decor</button>
+</div>
+
+<div class="container gallery">
+    <div class="row">
+
+        <div class="col-md-4 item pottery">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=500&q=60">
+                <div class="card-body">
+                    <h4>Clay Pots</h4>
+                    <p>Traditional handmade pottery</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 item embroidery">
+            <div class="card">
+                <img src="handmade-embroidery-folk-arts-crafts.jpg">
+                <div class="card-body">
+                    <h4>Embroidery Art</h4>
+                    <p>Handmade embroidery designs</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 item wood">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=500&q=60">
+                <div class="card-body">
+                    <h4>Wood Crafts</h4>
+                    <p>Wood decoration items</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="footer">
+    <h3>VENUS HANDICRAFTS</h3>
+    <p>Handmade with love</p>
+</div>
+
+<script>
+function filter(x) {
+    let items = document.querySelectorAll(".item");
+    items.forEach(i => {
+        if (x == "all" || i.classList.contains(x)) {
+            i.style.display = "block";
+        } else {
+            i.style.display = "none";
+        }
+    });
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

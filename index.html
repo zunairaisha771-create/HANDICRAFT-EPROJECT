@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HandyCraft Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+   
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+    }
+    a { text-decoration: none; color: inherit; }
+    .navbar-dark .navbar-nav .nav-link { color: #f5f5f5; }
+    .navbar-dark .navbar-nav .nav-link:hover { color: #ffb347; }
+
+
+    .hero {
+      background: url('https://m.media-amazon.com/images/S/aplus-media-library-service-media/a8a40aed-1b91-4c92-94d0-e37a169e449d.__CR0,0,1464,625_PT0_SX1464_V1___.jpg') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 { font-weight: bold; }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top:0; left:0; width:100%; height:100%;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+    }
+    .hero-content h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero-content p { font-size: 1.2rem; margin-bottom: 20px; }
+    .btn-hero { background: #ffb347; color: #121212; border-radius: 50px; padding: 15px 40px; font-weight: bold; display: inline-block; transition: 0.3s; }
+    .btn-hero:hover { background: #e6a13e; transform: scale(1.05); }
+
+
+    .about { padding: 80px 0; }
+    .about img { max-width: 100%; border-radius: 10px; }
+
+    .navbar-brand h2 { color: #ffb347; font-weight: bold; margin: 0; }
+
+   
+    .product-card {
+      background-color: #1e1e1e;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .product-card:hover { transform: scale(1.05); }
+    .product-card img { width: 100%; height: 200px; object-fit: cover; }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover { transform: scale(1.05); }
+
+    .contact { padding: 80px 0; }
+    .contact input, .contact textarea {
+      background-color: #1e1e1e;
+      border: none;
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+
+    footer { background: #1a1a1a; padding: 20px 0; text-align: center; color: #ccc; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top" style="background-color: black;">
+    <div class="container">
+      <a class="navbar-brand" href="index (1).html">
+        <h2>HandyCraft</h2>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-white" href="index (1).html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="query.html">Contact/Query</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Crafting Beauty, One Handmade Piece at a Time</h1>
+      <p>Discover unique, handcrafted treasures that bring warmth and style to your home.</p>
+      <a href="gallery.html" class="btn btn-hero">Explore Now</a>
+    </div>
+  </section>
+
+  <section class="about container" id="about">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2>About HandyCraft</h2>
+        <p>At HandyCraft, we believe in the magic of handmade creations. Blending tradition with modern design, each piece carries a story.</p>
+        <a href="gallery.html" class="btn btn-outline-warning">View Our Gallery</a>
+      </div>
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1581783342308-f792dbdd27c5" alt="About Image">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 HandyCraft. All Rights Reserved.</p>
+    <div>
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
